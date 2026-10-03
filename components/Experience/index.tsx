@@ -3,132 +3,198 @@ import Timeline from "../ui/timeline";
 
 const experienceData = [
   {
+    title: "Independent",
+    date: "Jan 2026 - Present",
+    subtitle: "Independent Software Developer",
+    content: (
+      <div className="space-y-6 text-gray-700 dark:text-gray-300 text-sm">
+        <div>
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2 flex items-center gap-2">
+            <span>Carvix – Fuel Tracking Mobile Application</span>
+            <span className="text-xs font-normal text-neutral-500">
+              (<a href="https://carvix.app" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">carvix.app</a> · <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">App Store</a>)
+            </span>
+          </h4>
+          <ul className="list-disc list-inside space-y-2">
+            <li>
+              Engineered an end-to-end mobile application from concept to launch using React Native and Supabase, enabling users to log and monitor fuel expenditures either via camera receipt scanning (AI/OCR) or manual input; released on the App Store in May 2026.
+            </li>
+            <li>
+              Architected a real-time dashboard displaying spending trends, average consumption, and profit/loss metrics. Integrated AI for receipt parsing and user feedback, Google Maps for real-time nearby station fuel pricing, and RevenueCat for in-app subscription lifecycle management.
+            </li>
+            <li>
+              Achieved a 4.8/5 App Store rating (16 ratings), onboarding ~400 registered users with 150–200 monthly active users (MAU).
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2">
+            Freelance Web Projects
+          </h4>
+          <ul className="list-disc list-inside space-y-2">
+            <li>
+              Co-developed two tourist transfer booking web platforms for an Antalya-based tourism company, enabling visitors to choose vehicles, view routes, calculate transparent pricing, and schedule trips. Headed client communications and project management while actively contributing to frontend development.
+            </li>
+            <li>
+              Configured and launched an e-commerce platform (<a href="https://carsimavm.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">carsimavm.com</a>) from scratch on Ikas infrastructure and managed its operational setup.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2 flex items-center gap-2">
+            <span>Content Creation & Algorithmic Problem Solving</span>
+          </h4>
+          <ul className="list-disc list-inside space-y-2">
+            <li>
+              Created software engineering and AI content on Instagram (<a href="https://www.instagram.com/buildwithmami/" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">@buildwithmami</a>) detailing the development journey of Carvix, growing a community of 12K+ followers and generating over 2 million video views (700K+ on the Carvix build series).
+            </li>
+            <li>
+              Sharpened algorithmic problem-solving by completing coding problems across LeetCode, HackerRank, and Codewars, publishing curated solutions on an open-source web platform (<a href="https://algorithm-with-mami.vercel.app" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">algorithm-with-mami</a>).
+            </li>
+          </ul>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5 pt-2">
+          {["React Native", "Expo", "TypeScript", "Supabase", "PostgreSQL", "RevenueCat"].map((tech) => (
+            <span
+              key={tech}
+              className="text-xs font-medium px-2.5 py-1 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200 dark:border-neutral-700"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+      </div>
+    ),
+  },
+  {
     title: "Ayasofyazılım",
     date: "Jan 2025 - Dec 2025",
-    subtitle: "Frontend Engineer (Kocaeli, Bilişim Vadisi)",
+    subtitle: "Frontend Developer (Kocaeli, Bilişim Vadisi)",
     content: (
-      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-4">
-        <li>
-          Developed the user interface of the SSR tax-free refund web application using React and TypeScript, optimizing onboarding, transaction flows, and document submission to enhance the overall user experience.
-        </li>
-        <li>
-          Built the mobile version of the SSR refund application with Expo, enabling store and field staff to perform the same operations seamlessly on mobile; improved workflow speed with QR & barcode scanning and fast invoice processing.
-        </li>
-        <li>
-          Integrated advanced identity verification technologies including FaceMatch, Liveness Detection, OCR-MRZ, and NFC Passport Reading, establishing a high-security authentication process to prevent identity fraud attempts.
-        </li>
-        <li>
-          Strengthened security processes by implementing encrypted data handling, offline-capable NFC passport validation, and multi-layered data validation to ensure compliance with international standards.
-        </li>
-        <li>
-         Developed a performance and SEO-optimized corporate landing page using Next.js and Strapi, providing a modular content structure that enabled non-technical teams to manage updates independently.
-        </li>
-        <li>
-         Contributed to admin panel development to improve the efficiency of transaction and identity review workflows, delivering functional UI enhancements that supported core operational teams.
-        </li>
-      </ul>
+      <div className="space-y-6 text-gray-700 dark:text-gray-300 text-sm">
+        <div>
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2">
+            UpWithCrowd – Equity Crowdfunding Platform
+          </h4>
+          <ul className="list-disc list-inside space-y-2">
+            <li>
+              Built the frontend of an equity crowdfunding platform from scratch within the team's monorepo architecture, collaborating closely with backend engineers and mastering the regulatory workflows of the crowdfunding sector.
+            </li>
+            <li>
+              Deepened production expertise in Next.js and React while establishing reusable UI component architectures.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2">
+            Unirefund – Global Tax-Free Shopping Platform
+          </h4>
+          <ul className="list-disc list-inside space-y-2">
+            <li>
+              Co-developed the React Native POS application used by retail merchants to generate tax-free invoices; integrated automated data fetching, OCR camera receipt scanning, and NFC ID/passport reading.
+            </li>
+            <li>
+              Conducted intensive performance optimizations on resource-constrained POS hardware: reduced app startup time from 5–10s to 1–2s, and cut custom numpad input response time from 1.5–2s down to ~0.3s (e.g. migrating from TouchableOpacity to Pressable and fine-tuning render cycles).
+            </li>
+            <li>
+              Developed major modules of the Next.js web application allowing travelers to access and manage tax-free refund claims via passport or ID verification.
+            </li>
+            <li>
+              Engineered a rigorous 4-step identity verification flow to prevent fraud: MRZ ID/passport OCR scanning, NFC chip data extraction, FaceMatch between camera feed and document photograph, and interactive liveness checks (head turn and proximity prompts) to thwart photo-to-camera spoofing attempts.
+            </li>
+            <li>
+              Created the official Unirefund landing page with Next.js and Strapi CMS, and contributed to the platform's mobile client.
+            </li>
+            <li>
+              Authored foundational UI integration tests for form-intensive screens using Playwright.
+            </li>
+          </ul>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5 pt-2">
+          {[
+            "React",
+            "Next.js",
+            "TypeScript",
+            "React Native",
+            "Expo",
+            "Strapi",
+            "Playwright",
+            "TensorFlow",
+            "AWS",
+          ].map((tech) => (
+            <span
+              key={tech}
+              className="text-xs font-medium px-2.5 py-1 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200 dark:border-neutral-700"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+      </div>
     ),
   },
   {
     title: "Büyük Anadolu Hospitals",
     date: "Sep 2024 - Nov 2024",
-    subtitle: "Computer Engineer (Kocaeli)",
+    subtitle: "Software Developer (Kocaeli)",
     content: (
-      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-2">
-        <li>
-          Led the development of web projects using React.js, Next.js, Node.js,
-          MongoDB, and PHP technologies.
-        </li>
-        <li>
-          Managed Git flow, defined code standards, and oversaw merge operations
-          to ensure quality and consistency.
-        </li>
-        <li>
-          Developed and presented data-driven reports using the Qlik Sense
-          platform, providing actionable insights to hospital management.
-        </li>
-        <li>
-          Made strategic decisions to resolve technical challenges in web
-          projects and implement new technologies.
-        </li>
-      </ul>
+      <div className="space-y-4 text-gray-700 dark:text-gray-300 text-sm">
+        <ul className="list-disc list-inside space-y-2">
+          <li>
+            Established agile collaboration routines for a 3-member engineering team by instituting daily standups and structuring communication and project management workflows.
+          </li>
+          <li>
+            Engineered web portals and operational pages using Next.js and React to meet the internal operational needs of hospital medical and administrative staff.
+          </li>
+          <li>
+            Participated in business reporting initiatives with Power BI, gaining foundational data analysis, data modeling, and reporting experience.
+          </li>
+        </ul>
+
+        <div className="flex flex-wrap gap-1.5 pt-2">
+          {["Next.js", "React", "Power BI"].map((tech) => (
+            <span
+              key={tech}
+              className="text-xs font-medium px-2.5 py-1 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200 dark:border-neutral-700"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+      </div>
     ),
   },
   {
-    title: "Architecht - Kuveyt Türk Participation Bank",
+    title: "Architecht",
     date: "Dec 2023 - Jun 2024",
-    subtitle: "Computer Engineer Intern (Konya)",
+    subtitle: "Software Developer Intern (Part-Time) (Konya)",
     content: (
-      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-2">
-        <li>
-          Various screen enhancements and bug fixes were made in the desktop
-          application named BOA and the web application named BOA One, which are
-          used by various participation banks serving in Turkey.
-        </li>
-        <li>
-          In web development, TypeScript and React.js were used for Frontend,
-          while .Net and SQL were preferred for Backend.
-        </li>
-        <li>Various screens were developed using WPF for BOA application.</li>
-      </ul>
-    ),
-  },
-  {
-    title: "Geniousoft",
-    date: "Jul 2023 - Aug 2023",
-    subtitle: "Intern Software Developer (Remote)",
-    content: (
-      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-2">
-        <li>
-          Coded web servers using Node.js and integrated them with interfaces.
-        </li>
-        <li>
-          Designed user-friendly interfaces using Next.js and TypeScript to
-          enhance the user experience.
-        </li>
-        <li>
-          A detailed story was written for the designed components and added to
-          Storybook.
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "Dominage",
-    date: "Jan 2023 - Feb 2023",
-    subtitle: "Junior Software Developer (Remote)",
-    content: (
-      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-2">
-        <li>
-          Collaborated with the band to set up a task system using Notion,
-          streamlining the process for addressing interface bugs and UI fixes.
-        </li>
-        <li>
-          Integrated smart contracts using Ethers.js, enabling secure user
-          interaction with crypto wallets.
-        </li>
-        <li>
-          Designed and developed user-friendly interface for swapping old NFTs
-          with new ones for a rock band group.
-        </li>
-      </ul>
-    ),
-  },
-  {
-    title: "TrueFeedBack",
-    date: "May 2022 - Dec 2022",
-    subtitle: "Intern Software Developer (Konya)",
-    content: (
-      <ul className="list-disc list-inside text-gray-700 dark:text-gray-300 text-sm space-y-2">
-        <li>
-          During these training sessions, I collaborated with teammates to
-          complete the given tasks.
-        </li>
-        <li>
-          I attended training sessions related to design and coding
-          fundamentals.
-        </li>
-      </ul>
+      <div className="space-y-4 text-gray-700 dark:text-gray-300 text-sm">
+        <ul className="list-disc list-inside space-y-2">
+          <li>
+            Analyzed the core BOA banking platform in the participation banking sector and developed orientation projects leveraging C#/.NET, TypeScript, React, and MSSQL.
+          </li>
+          <li>
+            Actively participated in Scrum team ceremonies including sprint planning and daily standups, gaining hands-on experience in enterprise Agile practices.
+          </li>
+        </ul>
+
+        <div className="flex flex-wrap gap-1.5 pt-2">
+          {["C#", ".NET", "TypeScript", "React", "MSSQL", "Agile / Scrum"].map((tech) => (
+            <span
+              key={tech}
+              className="text-xs font-medium px-2.5 py-1 rounded-full bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200 dark:border-neutral-700"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+      </div>
     ),
   },
 ];

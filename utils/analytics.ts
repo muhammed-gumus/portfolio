@@ -36,10 +36,10 @@ export const trackResumeDownload = () => {
     label: "Resume PDF Download",
     value: 1,
     custom_parameters: {
-      file_name: "MuhammedGumus-Frontend&Product-Developer-Resume.pdf",
+      file_name: "Muhammed_Gumus_Frontend_Developer_CV.pdf",
       file_extension: "pdf",
       link_text: "Resume",
-      description: "Frontend Engineer Resume Download",
+      description: "Frontend Developer CV Download",
       action_type: "download",
       page_location: window.location.href,
     },

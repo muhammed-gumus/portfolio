@@ -15,14 +15,15 @@ const projects: Project[] = [
   {
     name: "Carvix",
     description:
-      "Carvix is an advanced AI-powered fuel tracking and savings platform. Users can instantly scan fuel receipts using AI, track real-time fuel prices across Turkey, and receive personalized savings recommendations. It also includes detailed vehicle/driver management and professional reporting.",
-    image: "/image/carvix.png",
+      "A fuel tracking mobile app developed from concept to App Store release with React Native and Supabase. Users track fuel expenses via camera receipt scanning (AI/OCR) or manual input, and monitor consumption and profit/loss on a live dashboard. Integrated AI for receipt parsing and user feedback, Google Maps for nearby station pricing, and RevenueCat for subscriptions. Achieved a 4.8/5 App Store rating, ~400 registered users, and 150–200 monthly active users.",
+    image: "/image/carvix-img.png",
     technologies: [
       "React Native",
-      "TypeScript",
       "Expo",
-      "Next.js",
-      "TailwindCSS",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "RevenueCat",
     ],
     githubLink: "",
     externalLink: "https://carvix.app/",

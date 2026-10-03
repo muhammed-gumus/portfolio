@@ -45,12 +45,11 @@ export default function Home() {
           <div className="h-1 w-24 bg-black dark:bg-white mb-8 mx-auto md:mx-0 transition-all duration-300"></div>
 
           <p className="text-base md:text-lg mb-10 text-gray-700 dark:text-gray-300 leading-relaxed max-w-2xl">
-            I am a Frontend Developer specializing in React and Next.js
-            technologies. I develop user-friendly, high-performance, and
-            scalable web interfaces. I also have experience in mobile (React
-            Native/Expo) and backend technologies. I am a software developer who
-            adapts quickly to new technologies, thrives in team environments,
-            and is passionate about product development.
+            I am a collaborative, diligent, and adaptable Frontend Developer dedicated to
+            building performant web applications with React and Next.js, as well as mobile
+            apps with React Native and Expo. Having taken full ownership in both corporate
+            teams and my own independent products, I take pride in delivering projects from
+            concept to completion with an ongoing drive for learning and growth.
           </p>
 
           <div className="flex items-center justify-center lg:justify-start">

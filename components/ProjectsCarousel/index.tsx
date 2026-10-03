@@ -20,14 +20,15 @@ const projects: Project[] = [
   {
     name: "Carvix",
     description:
-      "Carvix is an advanced AI-powered fuel tracking and savings platform. Users can instantly scan fuel receipts using AI, track real-time fuel prices across Turkey, and receive personalized savings recommendations. It also includes detailed vehicle/driver management and professional reporting.",
-    image: "/image/carvix.png",
+      "A fuel tracking mobile app developed from concept to App Store release with React Native and Supabase. Users track fuel expenses via camera receipt scanning (AI/OCR) or manual input, and monitor consumption and profit/loss on a live dashboard. Integrated AI for receipt parsing and user feedback, Google Maps for nearby station pricing, and RevenueCat for subscriptions. Achieved a 4.8/5 App Store rating, ~400 registered users, and 150–200 monthly active users.",
+    image: "/image/carvix-img.png",
     technologies: [
       "React Native",
-      "TypeScript",
       "Expo",
-      "Next.js",
-      "TailwindCSS",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "RevenueCat",
     ],
     githubLink: "",
     externalLink: "https://carvix.app/",
@@ -148,7 +149,7 @@ const ProjectsCarousel: React.FC = () => {
       className="flex flex-col md:flex-row-reverse w-full h-full bg-slate-50 dark:bg-neutral-900 overflow-hidden"
     >
       {/* Right Content (Image) - Top on mobile, Right on desktop */}
-      <div className="w-full h-56 md:h-full md:w-3/5 relative flex-shrink-0">
+      <div className="w-full h-44 sm:h-52 md:h-full md:w-1/2 relative flex-shrink-0">
         <Image
           src={project.image}
           alt={project.name}
@@ -157,50 +158,52 @@ const ProjectsCarousel: React.FC = () => {
           sizes="(max-width: 768px) 100vw, 50vw"
         />
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-50/10 via-transparent to-transparent md:bg-gradient-to-l md:from-slate-50/0 md:via-slate-50/0 md:to-slate-50/0 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-50/20 via-transparent to-transparent md:bg-gradient-to-l md:from-slate-50/0 md:via-slate-50/0 md:to-slate-50/0 pointer-events-none" />
       </div>
 
       {/* Left Content (Text) - Bottom on mobile, Left on desktop */}
-      <div className="w-full md:w-2/5 p-6 md:p-10 flex flex-col justify-center flex-1 md:h-full overflow-y-auto">
-        <h3 className="text-2xl md:text-3xl font-bold text-neutral-800 dark:text-neutral-100 mb-2 md:mb-4">
-          {project.name}
-        </h3>
+      <div className="w-full md:w-1/2 p-4 sm:p-6 md:p-6 lg:p-8 flex flex-col justify-between flex-1 md:h-full overflow-hidden">
+        <div>
+          <h3 className="text-xl sm:text-2xl md:text-2xl lg:text-3xl font-bold text-neutral-800 dark:text-neutral-100 mb-1.5 sm:mb-2.5">
+            {project.name}
+          </h3>
 
-        {/* Technologies */}
-        <div className="flex flex-wrap gap-2 mb-4">
-          {project.technologies.slice(0, 5).map((tech) => (
-            <span
-              key={tech}
-              className="px-2 py-1 text-xs md:text-sm font-medium bg-white dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700 rounded-lg text-neutral-600 dark:text-neutral-300"
-            >
-              {tech}
-            </span>
-          ))}
+          {/* Technologies */}
+          <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-2 sm:mb-3">
+            {project.technologies.slice(0, 6).map((tech) => (
+              <span
+                key={tech}
+                className="px-2 py-0.5 sm:px-2.5 sm:py-1 text-xs md:text-xs lg:text-sm font-medium bg-white dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700 rounded-md sm:rounded-lg text-neutral-700 dark:text-neutral-300"
+              >
+                {tech}
+              </span>
+            ))}
+          </div>
+
+          <p className="text-xs sm:text-sm md:text-sm lg:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed mb-3 sm:mb-4 line-clamp-7 sm:line-clamp-8 md:line-clamp-9">
+            {project.description}
+          </p>
         </div>
 
-        <p className="text-sm md:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed mb-6">
-          {project.description}
-        </p>
-
-        <div className="flex items-center gap-4 mt-auto">
+        <div className="flex items-center gap-2 sm:gap-3 md:gap-4 mt-auto pt-2">
           {project.githubLink && (
             <Link
               href={project.githubLink}
               target="_blank"
-              className="flex items-center gap-2 px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-black rounded-xl font-semibold hover:opacity-80 transition-opacity"
+              className="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-3 sm:px-4 py-2 bg-neutral-900 dark:bg-white text-white dark:text-black rounded-xl font-semibold hover:opacity-80 transition-opacity text-xs sm:text-sm"
             >
-              <IconBrandGithub className="w-5 h-5" />
-              <span className="text-sm">GitHub</span>
+              <IconBrandGithub className="w-4 h-4 sm:w-5 sm:h-5" />
+              <span>GitHub</span>
             </Link>
           )}
           {project.externalLink && (
             <Link
               href={project.externalLink}
               target="_blank"
-              className="flex items-center gap-2 px-4 py-2 bg-transparent border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 rounded-xl font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+              className="flex-1 sm:flex-initial flex items-center justify-center gap-2 px-3 sm:px-4 py-2 bg-transparent border border-neutral-300 dark:border-neutral-700 text-neutral-700 dark:text-neutral-300 rounded-xl font-semibold hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors text-xs sm:text-sm"
             >
-              <IconExternalLink className="w-5 h-5" />
-              <span className="text-sm">Live Demo</span>
+              <IconExternalLink className="w-4 h-4 sm:w-5 sm:h-5" />
+              <span>Live Demo</span>
             </Link>
           )}
         </div>
@@ -209,8 +212,8 @@ const ProjectsCarousel: React.FC = () => {
   ));
 
   return (
-    <section id="projects" className="w-full py-20 px-4 bg-white dark:bg-black">
-      <div className="max-w-9xl mx-auto py-10 px-4 md:px-8 lg:px-10 flex items-center justify-center">
+    <section id="projects" className="w-full py-12 md:py-16 px-1 sm:px-4 bg-white dark:bg-black scroll-mt-24">
+      <div className="max-w-9xl mx-auto py-6 md:py-10 px-2 sm:px-6 md:px-8 flex items-center justify-center">
         <Heading
           title="PROJECTS THAT SHAPED MY JOURNEY"
           description="A collection of the key projects I’ve built — each one reflecting my growth, creativity, and passion for development."
