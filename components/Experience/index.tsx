@@ -9,10 +9,10 @@ const experienceData = [
     content: (
       <div className="space-y-6 text-gray-700 dark:text-gray-300 text-sm">
         <div>
-          <h4 className="font-semibold text-base text-black dark:text-white mb-2 flex items-center gap-2">
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2 flex flex-wrap items-center gap-2">
             <span>Carvix – Fuel Tracking Mobile Application</span>
             <span className="text-xs font-normal text-neutral-500">
-              (<a href="https://carvix.app" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">carvix.app</a> · <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">App Store</a>)
+              (<a href="https://carvix.app" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">carvix.app</a> · <a href="https://apps.apple.com/tr/app/carvix/id6759937595?l=tr" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">App Store</a>)
             </span>
           </h4>
           <ul className="list-disc list-inside space-y-2">
@@ -90,8 +90,11 @@ const experienceData = [
         </div>
 
         <div>
-          <h4 className="font-semibold text-base text-black dark:text-white mb-2">
-            Unirefund – Global Tax-Free Shopping Platform
+          <h4 className="font-semibold text-base text-black dark:text-white mb-2 flex flex-wrap items-center gap-2">
+            <span>Unirefund – Global Tax-Free Shopping Platform</span>
+            <span className="text-xs font-normal text-neutral-500">
+              (<a href="https://unirefund.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">unirefund.com</a>)
+            </span>
           </h4>
           <ul className="list-disc list-inside space-y-2">
             <li>
@@ -107,7 +110,7 @@ const experienceData = [
               Engineered a rigorous 4-step identity verification flow to prevent fraud: MRZ ID/passport OCR scanning, NFC chip data extraction, FaceMatch between camera feed and document photograph, and interactive liveness checks (head turn and proximity prompts) to thwart photo-to-camera spoofing attempts.
             </li>
             <li>
-              Created the official Unirefund landing page with Next.js and Strapi CMS, and contributed to the platform's mobile client.
+              Created the official <a href="https://unirefund.com/" target="_blank" rel="noopener noreferrer" className="underline hover:text-black dark:hover:text-white">Unirefund landing page</a> with Next.js and Strapi CMS, and contributed to the platform's mobile client.
             </li>
             <li>
               Authored foundational UI integration tests for form-intensive screens using Playwright.
