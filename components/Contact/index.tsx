@@ -230,23 +230,22 @@ const Contact: React.FC = () => {
                 </p>
               )}
             </form>
-            <div className="grid grid-cols-5 gap-4 items-center justify-center mt-4 flex-wrap py-2">
+            {/* Social Links Section */}
+            <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mt-6 pt-5 border-t border-neutral-200 dark:border-neutral-800">
               {projects.map((p) => (
                 <a
                   key={p.title}
                   href={p.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex flex-col items-center gap-2 px-3 py-2 bg-transparent  rounded-full text-sm"
+                  className="flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-neutral-100 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-neutral-300 dark:hover:border-neutral-700 hover:bg-neutral-200/70 dark:hover:bg-neutral-800 transition-all duration-200 text-xs sm:text-sm font-medium text-neutral-800 dark:text-neutral-200 shadow-xs hover:scale-105 active:scale-95 group"
                 >
-                  <span className="flex-shrink-0">
+                  <span className="flex-shrink-0 text-neutral-700 dark:text-neutral-300 group-hover:text-black dark:group-hover:text-white transition-colors">
                     {React.cloneElement(p.icon as React.ReactElement, {
-                      className: "w-6 h-6 text-black dark:text-white",
+                      className: "w-4 h-4 sm:w-5 sm:h-5",
                     })}
                   </span>
-                  <span className="font-medium text-gray-900 dark:text-white">
-                    {p.title}
-                  </span>
+                  <span>{p.title}</span>
                 </a>
               ))}
             </div>
