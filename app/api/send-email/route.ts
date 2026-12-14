@@ -2,15 +2,15 @@ import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { rateLimiter } from "@/lib/rate-limit";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+export const dynamic = "force-dynamic";
 
 export async function POST(req: NextRequest) {
   // 1. Rate Limiting Check (Limits to 3 requests per hour per IP)
   const ip = req.headers.get("x-forwarded-for") || "unknown";
-  
+
   // Rate Limit: 3 requests per 60 minutes
   const isAllowed = rateLimiter(req, { limit: 3, window: 60 * 60 * 1000 });
-  
+
   if (!isAllowed) {
     console.warn("[API] Rate limit exceeded for IP:", ip);
     return NextResponse.json(
@@ -43,9 +43,9 @@ export async function POST(req: NextRequest) {
     // Ideally we would check a DB or Redis here. 
     // Given the constraints, we rely on the honeypot primarily.
     // However, we can check basic headers or adding a timestamp token from client could help.
-    
+
     // For now, let's stick to honeypot as it's very effective against generic spam bots.
-    
+
     if (!name || !email || !message) {
       console.warn("[API] Missing fields:", { name, email, message });
       return NextResponse.json(
@@ -53,6 +53,15 @@ export async function POST(req: NextRequest) {
         { status: 400 }
       );
     }
+
+    if (!process.env.RESEND_API_KEY) {
+      console.error("[API] RESEND_API_KEY is not configured");
+      return NextResponse.json(
+        { error: "Email service is not configured" },
+        { status: 500 }
+      );
+    }
+    const resend = new Resend(process.env.RESEND_API_KEY);
 
     console.log("[API] Sending email with:", { name, email, message });
     const sendResult = await resend.emails.send({
