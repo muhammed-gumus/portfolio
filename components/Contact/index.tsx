@@ -241,7 +241,7 @@ const Contact: React.FC = () => {
                   className="flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-neutral-100 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-neutral-300 dark:hover:border-neutral-700 hover:bg-neutral-200/70 dark:hover:bg-neutral-800 transition-all duration-200 text-xs sm:text-sm font-medium text-neutral-800 dark:text-neutral-200 shadow-xs hover:scale-105 active:scale-95 group"
                 >
                   <span className="flex-shrink-0 text-neutral-700 dark:text-neutral-300 group-hover:text-black dark:group-hover:text-white transition-colors">
-                    {React.cloneElement(p.icon as React.ReactElement, {
+                    {React.cloneElement(p.icon as React.ReactElement<{ className?: string }>, {
                       className: "w-4 h-4 sm:w-5 sm:h-5",
                     })}
                   </span>

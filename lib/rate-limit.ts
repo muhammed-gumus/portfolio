@@ -11,7 +11,10 @@ interface RateLimitConfig {
 
 export function rateLimiter(req: NextRequest, config: RateLimitConfig = { limit: 2, window: 60 * 60 * 1000 }) {
   // Get IP address
-  const ip = req.headers.get("x-forwarded-for") || req.ip || "unknown";
+  const ip =
+    req.headers.get("cf-connecting-ip") ||
+    req.headers.get("x-forwarded-for") ||
+    "unknown";
   
   const now = Date.now();
   const windowStart = now - config.window;
